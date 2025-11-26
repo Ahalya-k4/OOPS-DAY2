@@ -1,0 +1,75 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(135deg,blue 0%,purple 100%);
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.container{
+    background-color: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 10px 50px grey;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+header h1{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+header p{
+    color: rgb(64, 53, 53);
+    font-size: smaller;
+}
+label{
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 5px;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input[type="text"],input[type="email"],select,textarea,button{
+    width: 100%;
+    border-radius: 5px;
+    padding: 8px 16px;
+    border: 1px solid black;
+}
+input[type="text"],input[type="email"],select:focus,textarea:focus,button{
+    border-color: blue;
+}    
+.submit-btn{
+    padding: 8px 16px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    text-transform: uppercase;
+}
+.submit-btn:hover{
+    opacity: 0.7;
+}
+input:invalid:not(:placeholder-shown),textarea:invalid:not(:placeholder-shown){
+    border-color: red;
+}
+input:valid:not(:placeholder-shown),textarea:valid:not(:placeholder-shown){
+    border-color: green; 
+}
+textarea{
+    resize: vertical;
+}
